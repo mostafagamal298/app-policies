@@ -1,2 +1,1 @@
-# app-policies
-Privacy policies for Mostafa Gamal's apps
+Privacy policy pages for the apps developed by Eng. Mostafa Gamal.
